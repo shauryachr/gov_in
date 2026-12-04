@@ -3,78 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Citizen Scheme Eligibility Check | Government of India</title>
-<style>
-  :root{--navy:#1a3c6e;--saffron:#ff9933;--green:#138808;--bg:#f4f6fa;--text:#1f2937;--border:#c7cedb}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:"Segoe UI","Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
-  .tricolor{height:6px;background:linear-gradient(to right,var(--saffron) 33.3%,#fff 33.3% 66.6%,var(--green) 66.6%);border-bottom:1px solid #ddd}
-  .topbar{background:#0f2747;color:#fff;font-size:13px;padding:6px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  .topbar a{color:#fff;text-decoration:none;margin-left:14px}
-  header{background:#fff;padding:14px 24px;display:flex;align-items:center;gap:18px;border-bottom:3px solid var(--navy)}
-  header img{width:80px;height:80px;object-fit:cover;border-radius:6px;flex-shrink:0}
-  header .hindi{font-size:22px;color:var(--navy);font-weight:700}
-  header h1{margin:0;font-size:24px;color:var(--navy)}
-  header p{margin:2px 0 0;font-size:14px;color:#555}
-  nav{background:var(--navy)}
-  nav ul{list-style:none;margin:0;padding:0 24px;display:flex;flex-wrap:wrap}
-  nav a{display:block;color:#fff;text-decoration:none;padding:12px 18px;font-size:15px}
-  nav a:hover,nav a.active{background:var(--saffron);color:#000}
-  main{max-width:760px;margin:32px auto;padding:0 16px}
-  .crumb{font-size:14px;margin-bottom:14px}
-  .crumb a{color:var(--navy)}
-  .notice{background:#fff8e6;border-left:5px solid var(--saffron);padding:12px 16px;font-size:14px;margin-bottom:20px}
-  .card{background:#fff;border:1px solid var(--border);border-top:4px solid var(--navy);box-shadow:0 2px 6px rgba(0,0,0,.06)}
-  .card h2{margin:0;padding:18px 24px;font-size:22px;color:var(--navy);border-bottom:1px solid var(--border)}
-  .card h2 small{display:block;font-size:15px;font-weight:600;color:#555}
-  .card .intro{padding:16px 24px 0;margin:0;font-size:15px;color:#444}
-  form{padding:16px 24px 24px}
-  label{display:block;font-weight:600;margin:18px 0 6px;font-size:15px}
-  label .hi{font-weight:400;color:#555;font-size:13.5px}
-  label .req{color:#c00}
-  input[type=text],input[type=email],select,input[type=file]{width:100%;padding:10px 12px;border:1px solid var(--border);background:#fff;font-size:15px;border-radius:2px}
-  input:focus,select:focus{outline:3px solid #9bb8e8;border-color:var(--navy)}
-  .hint{font-size:12.5px;color:#666;margin-top:4px}
-  .consent{display:flex;gap:10px;margin-top:20px;font-size:14px;align-items:flex-start}
-  .consent label{margin:0;font-weight:400}
-  button{margin-top:24px;background:var(--navy);color:#fff;border:0;padding:12px 36px;font-size:16px;font-weight:600;cursor:pointer;border-radius:2px}
-  button:hover{background:#12305a}
-  button:disabled{background:#7a8aa5;cursor:wait}
-  .alert{display:none;margin:16px 24px 0;padding:12px 16px;border-left:5px solid #c00;background:#fdecea;color:#7a1010;font-size:14px}
-  .success{display:none;padding:32px 24px;text-align:center}
-  .success .tick{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;font-size:36px;line-height:64px;margin:0 auto 12px}
-  .success h3{margin:0 0 8px;color:var(--green);font-size:22px}
-  .ref{display:inline-block;margin:14px 0;padding:8px 18px;border:1px dashed var(--navy);background:#f0f4fb;font-family:monospace;font-size:16px;color:var(--navy)}
-  .success a.btn{display:inline-block;margin:6px 10px 0;color:var(--navy);font-weight:600}
-  footer{margin-top:48px;background:#0f2747;color:#cfd8e8;font-size:13px;text-align:center;padding:20px 16px}
-  footer a{color:#fff;margin:0 8px;text-decoration:none}
-  @media(max-width:600px){header{flex-direction:column;text-align:center}}
-</style>
+<title>Check Eligibility | Citizen Scheme Eligibility Portal</title>
+<meta name="description" content="Submit your details and identity document to check your eligibility for welfare schemes.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to main content | मुख्य सामग्री पर जाएँ</a>
 <div class="tricolor"></div>
 <div class="topbar">
   <span>Government of India | भारत सरकार</span>
-  <span><a href="#main">Skip to main content | मुख्य सामग्री पर जाएँ</a><a href="#">A-</a><a href="#">A</a><a href="#">A+</a></span>
+  <span class="fs"><button type="button" data-font="dec" aria-label="Decrease text size">A-</button><button type="button" data-font="reset" aria-label="Normal text size">A</button><button type="button" data-font="inc" aria-label="Increase text size">A+</button></span>
 </div>
-
-<header>
-  <img src="logo.jpg" alt="State Emblem of India - Satyameva Jayate">
+<header class="site-header">
+  <a href="index.html"><img src="assets/img/logo.jpg" alt="State Emblem of India - Satyameva Jayate"></a>
   <div>
     <div class="hindi">नागरिक योजना पात्रता जाँच पोर्टल</div>
-    <h1>Citizen Scheme Eligibility Portal</h1>
+    <p class="en">Citizen Scheme Eligibility Portal</p>
     <p>Government of India | Digital India</p>
   </div>
 </header>
-
-<nav>
+<nav aria-label="Main navigation">
   <ul>
     <li><a href="index.html">Home | मुख्य पृष्ठ</a></li>
-    <li><a class="active" href="form.html">Check Eligibility | पात्रता जाँच</a></li>
-    <li><a href="#">Track Application | आवेदन ट्रैक करें</a></li>
-    <li><a href="#">FAQs | सामान्य प्रश्न</a></li>
-    <li><a href="#">Contact Us | संपर्क करें</a></li>
+    <li><a href="form.html" aria-current="page">Check Eligibility | पात्रता जाँच</a></li>
+    <li><a href="track.html">Track Application | आवेदन ट्रैक करें</a></li>
+    <li><a href="faq.html">FAQs | सामान्य प्रश्न</a></li>
+    <li><a href="contact.html">Contact Us | संपर्क करें</a></li>
   </ul>
 </nav>
 
@@ -84,8 +40,7 @@
 
   <section class="card">
     <h2>Citizen Scheme Eligibility Check <small>नागरिक योजना पात्रता जाँच</small></h2>
-
-    <div id="alert" class="alert" role="alert"></div>
+    <div id="alert" class="alert" role="alert" hidden></div>
 
     <div id="formWrap">
       <p class="intro">Upload your identity document once. We extract the facts, check them against state and central welfare schemes and prepare your applications.<br>
@@ -93,14 +48,14 @@
 
       <form id="eligibilityForm" novalidate>
         <label for="name">Full Name <span class="hi">/ पूरा नाम</span> <span class="req">*</span></label>
-        <input type="text" id="name" name="Full Name" required placeholder="As written on your identity document">
+        <input type="text" id="name" name="fullName" required maxlength="100" autocomplete="name" placeholder="As written on your identity document">
 
         <label for="email">Email <span class="hi">/ ईमेल</span> <span class="req">*</span></label>
-        <input type="email" id="email" name="Email" required placeholder="name@example.com">
+        <input type="email" id="email" name="email" required maxlength="120" autocomplete="email" placeholder="name@example.com">
         <div class="hint">Updates on your applications will be sent here. / आपके आवेदनों की जानकारी इसी पते पर भेजी जाएगी।</div>
 
         <label for="state">State / Union Territory <span class="hi">/ राज्य / केंद्र शासित प्रदेश</span> <span class="req">*</span></label>
-        <select id="state" name="State" required>
+        <select id="state" name="state" required>
           <option value="">-- Select | चुनें --</option>
           <option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option>
           <option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option>
@@ -118,7 +73,7 @@
         </select>
 
         <label for="document">Identity Document <span class="hi">/ पहचान दस्तावेज़</span> <span class="req">*</span></label>
-        <input type="file" id="document" name="Identity Document" required accept=".pdf,.jpg,.jpeg,.png">
+        <input type="file" id="document" name="document" required accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png">
         <div class="hint">PDF, JPG or PNG, maximum 5 MB. / अधिकतम आकार 5 MB।</div>
 
         <div class="consent">
@@ -126,63 +81,29 @@
           <label for="consent">I consent to the use of my document and details for checking scheme eligibility, as per the Digital Personal Data Protection Act, 2023. / मैं डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के अनुसार योजना पात्रता जाँच हेतु अपने दस्तावेज़ और विवरण के उपयोग की सहमति देता/देती हूँ।</label>
         </div>
 
-        <button type="submit" id="submitBtn">Submit | जमा करें</button>
+        <button class="btn" type="submit" id="submitBtn">Submit | जमा करें</button>
       </form>
     </div>
 
-    <div id="success" class="success" role="status">
-      <div class="tick">✓</div>
+    <div id="success" class="success" role="status" hidden>
+      <div class="tick" aria-hidden="true">✓</div>
       <h3>Submitted successfully | सफलतापूर्वक जमा किया गया</h3>
-      <p>We are checking your eligibility. You will receive the results and prepared applications on your email.<br>हम आपकी पात्रता जाँच रहे हैं। परिणाम और तैयार आवेदन आपके ईमेल पर भेजे जाएँगे।</p>
+      <p>We are checking your eligibility. Results and prepared applications will be sent to your email. Please save your reference number.<br>हम आपकी पात्रता जाँच रहे हैं। परिणाम और तैयार आवेदन आपके ईमेल पर भेजे जाएँगे। कृपया अपनी संदर्भ संख्या सुरक्षित रखें।</p>
+      <div>Reference No. | संदर्भ संख्या</div>
       <div class="ref" id="refNo"></div><br>
-      <a class="btn" href="form.html">Check another person | दूसरी जाँच करें</a>
-      <a class="btn" href="index.html">Back to Home | मुख्य पृष्ठ</a>
+      <a class="lnk" id="trackLink" href="track.html">Track this application | आवेदन ट्रैक करें</a>
+      <a class="lnk" href="form.html">Submit another | दूसरा जमा करें</a>
+      <a class="lnk" href="index.html">Home | मुख्य पृष्ठ</a>
     </div>
   </section>
 </main>
 
 <footer>
-  <p><a href="#">Terms &amp; Conditions</a>|<a href="#">Privacy Policy</a>|<a href="#">Accessibility Statement</a>|<a href="#">Help</a></p>
-  <p>Content owned, maintained and updated by the Government of India.<br>© 2026 All rights reserved.</p>
+  <p><a href="form.html">Check Eligibility</a>|<a href="track.html">Track Application</a>|<a href="faq.html">FAQs</a>|<a href="contact.html">Contact Us</a></p>
+  <p>Content owned, maintained and updated by the Government of India.<br>© <span data-year>2026</span> All rights reserved.</p>
 </footer>
-
-<script>
-  // Paste your n8n form/webhook production URL here
-  const WEBHOOK_URL = "https://shauryachr.app.n8n.cloud/webhook-test/portal";
-  const MAX_BYTES = 5 * 1024 * 1024;
-
-  const form = document.getElementById("eligibilityForm");
-  const alertBox = document.getElementById("alert");
-  const btn = document.getElementById("submitBtn");
-
-  function showError(msg){ alertBox.textContent = msg; alertBox.style.display = "block"; alertBox.scrollIntoView({behavior:"smooth",block:"center"}); }
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    alertBox.style.display = "none";
-
-    if (!form.checkValidity() || !document.getElementById("consent").checked) {
-      return showError("Please fill all mandatory fields and give consent. / कृपया सभी अनिवार्य फ़ील्ड भरें और सहमति दें।");
-    }
-    const file = document.getElementById("document").files[0];
-    if (file && file.size > MAX_BYTES) {
-      return showError("File is larger than 5 MB. / फ़ाइल 5 MB से बड़ी है।");
-    }
-
-    btn.disabled = true; btn.textContent = "Submitting... | जमा हो रहा है...";
-    try {
-      const res = await fetch(WEBHOOK_URL, { method: "POST", body: new FormData(form) });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      const ref = "CSE-" + new Date().getFullYear() + "-" + Math.random().toString(36).slice(2, 10).toUpperCase();
-      document.getElementById("refNo").textContent = "Reference No. | संदर्भ संख्या: " + ref;
-      document.getElementById("formWrap").style.display = "none";
-      alertBox.style.display = "none";
-      document.getElementById("success").style.display = "block";
-    } catch (err) {
-      showError("We could not submit your request. Please try again later. / आपका अनुरोध जमा नहीं हो सका। कृपया बाद में पुनः प्रयास करें।");
-      btn.disabled = false; btn.textContent = "Submit | जमा करें";
-    }
-  });
-</script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/form.js"></script>
 </body>
 </html>
