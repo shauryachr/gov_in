@@ -3,63 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Citizen Scheme Eligibility Portal | Government of India</title>
-<style>
-  :root{--navy:#1a3c6e;--saffron:#ff9933;--green:#138808;--bg:#f4f6fa;--text:#1f2937;--border:#c7cedb}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:"Segoe UI","Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-  .tricolor{height:6px;background:linear-gradient(to right,var(--saffron) 33.3%,#fff 33.3% 66.6%,var(--green) 66.6%);border-bottom:1px solid #ddd}
-  .topbar{background:#0f2747;color:#fff;font-size:13px;padding:6px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  .topbar a{color:#fff;text-decoration:none;margin-left:14px}
-  header{background:#fff;padding:14px 24px;display:flex;align-items:center;gap:18px;border-bottom:3px solid var(--navy)}
-  header img{width:80px;height:80px;object-fit:cover;border-radius:6px;flex-shrink:0}
-  header .hindi{font-size:22px;color:var(--navy);font-weight:700}
-  header h1{margin:0;font-size:24px;color:var(--navy)}
-  header p{margin:2px 0 0;font-size:14px;color:#555}
-  nav{background:var(--navy)}
-  nav ul{list-style:none;margin:0;padding:0 24px;display:flex;flex-wrap:wrap}
-  nav a{display:block;color:#fff;text-decoration:none;padding:12px 18px;font-size:15px}
-  nav a:hover,nav a.active{background:var(--saffron);color:#000}
-  .hero{background:linear-gradient(135deg,#0f2747,#1a3c6e);color:#fff;text-align:center;padding:56px 20px}
-  .hero .hi{font-size:30px;font-weight:700;margin:0}
-  .hero h2{font-size:28px;margin:6px 0 14px}
-  .hero p{max-width:680px;margin:0 auto 24px;color:#dbe5f5;font-size:16px}
-  .cta{display:inline-block;background:var(--saffron);color:#000;font-weight:700;padding:13px 34px;text-decoration:none;border-radius:2px;font-size:16px}
-  .cta:hover{background:#ffa947}
-  main{max-width:960px;margin:32px auto;padding:0 16px}
-  .notice{background:#fff8e6;border-left:5px solid var(--saffron);padding:12px 16px;font-size:14px;margin-bottom:28px}
-  h3.sec{color:var(--navy);border-bottom:2px solid var(--saffron);padding-bottom:6px;display:inline-block;margin:8px 0 16px}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:32px}
-  .box{background:#fff;border:1px solid var(--border);border-top:4px solid var(--navy);padding:18px;font-size:15px}
-  .box b{display:block;color:var(--navy);margin-bottom:6px;font-size:16px}
-  .num{display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;margin-bottom:8px}
-  .cats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
-  .cats span{background:#fff;border:1px solid var(--border);padding:8px 16px;font-size:14px;border-left:4px solid var(--green)}
-  footer{margin-top:48px;background:#0f2747;color:#cfd8e8;font-size:13px;text-align:center;padding:20px 16px}
-  footer a{color:#fff;margin:0 8px;text-decoration:none}
-  @media(max-width:700px){.grid{grid-template-columns:1fr}header{flex-direction:column;text-align:center}}
-</style>
+<title>Citizen Scheme Eligibility Portal | नागरिक योजना पात्रता जाँच पोर्टल</title>
+<meta name="description" content="Upload your identity document once and check your eligibility for state and central welfare schemes.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to main content | मुख्य सामग्री पर जाएँ</a>
 <div class="tricolor"></div>
 <div class="topbar">
   <span>Government of India | भारत सरकार</span>
-  <span><a href="#main">Skip to main content | मुख्य सामग्री पर जाएँ</a><a href="#">A-</a><a href="#">A</a><a href="#">A+</a></span>
+  <span class="fs"><button type="button" data-font="dec" aria-label="Decrease text size">A-</button><button type="button" data-font="reset" aria-label="Normal text size">A</button><button type="button" data-font="inc" aria-label="Increase text size">A+</button></span>
 </div>
-
-<header>
-  <img src="logo.jpg" alt="State Emblem of India - Satyameva Jayate">
+<header class="site-header">
+  <a href="index.html"><img src="assets/img/logo.jpg" alt="State Emblem of India - Satyameva Jayate"></a>
   <div>
     <div class="hindi">नागरिक योजना पात्रता जाँच पोर्टल</div>
-    <h1>Citizen Scheme Eligibility Portal</h1>
+    <p class="en">Citizen Scheme Eligibility Portal</p>
     <p>Government of India | Digital India</p>
   </div>
 </header>
-
-<nav>
+<nav aria-label="Main navigation">
   <ul>
-    <li><a class="active" href="index.html">Home | मुख्य पृष्ठ</a></li>
+    <li><a href="index.html" aria-current="page">Home | मुख्य पृष्ठ</a></li>
     <li><a href="form.html">Check Eligibility | पात्रता जाँच</a></li>
     <li><a href="track.html">Track Application | आवेदन ट्रैक करें</a></li>
     <li><a href="faq.html">FAQs | सामान्य प्रश्न</a></li>
@@ -68,13 +34,13 @@
 </nav>
 
 <section class="hero">
-  <p class="hi">नागरिक योजना पात्रता जाँच पोर्टल</p>
+  <h1 class="hi">नागरिक योजना पात्रता जाँच पोर्टल</h1>
   <h2>Citizen Scheme Eligibility Portal</h2>
   <p>Upload your identity document once. We check it against state and central welfare schemes and prepare your applications.<br>अपना पहचान दस्तावेज़ एक बार अपलोड करें। हम केंद्र और राज्य की योजनाओं से मिलान कर आपके आवेदन तैयार करते हैं।</p>
   <a class="cta" href="form.html">Check Your Eligibility | पात्रता जाँचें</a>
 </section>
 
-<main id="main">
+<main id="main" class="wide">
   <div class="notice"><strong>Important | महत्वपूर्ण:</strong> Never share your OTP or password with anyone. कृपया अपना OTP या पासवर्ड किसी से साझा न करें।</div>
 
   <h3 class="sec">How it works | यह कैसे काम करता है</h3>
@@ -91,15 +57,13 @@
     <span>Women &amp; Child | महिला एवं बाल</span><span>Food Security | खाद्य सुरक्षा</span>
   </div>
 
-  <div style="text-align:center">
-    <a class="cta" style="background:var(--navy);color:#fff" href="form.html">Start Eligibility Check | जाँच शुरू करें</a>
-  </div>
+  <p style="text-align:center"><a class="cta dark" href="form.html">Start Eligibility Check | जाँच शुरू करें</a></p>
 </main>
 
 <footer>
-  <p><a href="#">Terms &amp; Conditions</a>|<a href="#">Privacy Policy</a>|<a href="#">Accessibility Statement</a>|<a href="#">Help</a></p>
-  <p>Content owned, maintained and updated by the Government of India.<br>© 2026 All rights reserved.</p>
+  <p><a href="form.html">Check Eligibility</a>|<a href="track.html">Track Application</a>|<a href="faq.html">FAQs</a>|<a href="contact.html">Contact Us</a></p>
+  <p>Content owned, maintained and updated by the Government of India.<br>© <span data-year>2026</span> All rights reserved.</p>
 </footer>
-
+<script src="assets/js/common.js"></script>
 </body>
 </html>
