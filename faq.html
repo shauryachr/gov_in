@@ -4,80 +4,41 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAQs | Citizen Scheme Eligibility Portal</title>
-<style>
-  :root{--navy:#1a3c6e;--saffron:#ff9933;--green:#138808;--bg:#f4f6fa;--text:#1f2937;--border:#c7cedb}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:"Segoe UI","Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-  .tricolor{height:6px;background:linear-gradient(to right,var(--saffron) 33.3%,#fff 33.3% 66.6%,var(--green) 66.6%);border-bottom:1px solid #ddd}
-  .topbar{background:#0f2747;color:#fff;font-size:13px;padding:6px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  .topbar a{color:#fff;text-decoration:none;margin-left:14px}
-  header{background:#fff;padding:14px 24px;display:flex;align-items:center;gap:18px;border-bottom:3px solid var(--navy)}
-  header img{width:80px;height:80px;object-fit:cover;border-radius:6px;flex-shrink:0}
-  header .hindi{font-size:22px;color:var(--navy);font-weight:700}
-  header h1{margin:0;font-size:24px;color:var(--navy)}
-  header p{margin:2px 0 0;font-size:14px;color:#555}
-  nav{background:var(--navy)}
-  nav ul{list-style:none;margin:0;padding:0 24px;display:flex;flex-wrap:wrap}
-  nav a{display:block;color:#fff;text-decoration:none;padding:12px 18px;font-size:15px}
-  nav a:hover,nav a.active{background:var(--saffron);color:#000}
-  main{max-width:860px;margin:32px auto;padding:0 16px}
-  .crumb{font-size:14px;margin-bottom:14px}
-  .crumb a{color:var(--navy)}
-  h2.page{margin:0 0 4px;color:var(--navy);font-size:26px}
-  h2.page small{display:block;font-size:16px;color:#555;font-weight:600}
-  .search{width:100%;padding:12px 14px;border:1px solid var(--border);font-size:15px;margin:18px 0 8px;border-radius:2px}
-  .search:focus{outline:3px solid #9bb8e8;border-color:var(--navy)}
-  h3.sec{color:var(--navy);border-bottom:2px solid var(--saffron);padding-bottom:6px;display:inline-block;margin:26px 0 12px}
-  details{background:#fff;border:1px solid var(--border);border-left:4px solid var(--navy);margin-bottom:10px}
-  summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:15.5px;color:var(--navy);list-style:none;position:relative;padding-right:44px}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";position:absolute;right:18px;top:10px;font-size:22px;color:var(--saffron);font-weight:700}
-  details[open] summary::after{content:"\2212"}
-  details[open]{border-left-color:var(--saffron)}
-  details .ans{padding:0 18px 16px;font-size:15px;color:#333}
-  details .ans .hi{display:block;margin-top:8px;color:#555}
-  .none{display:none;background:#fff8e6;border-left:5px solid var(--saffron);padding:12px 16px;margin-top:16px}
-  .help{margin-top:36px;background:#fff;border:1px solid var(--border);border-top:4px solid var(--green);padding:18px 22px;text-align:center}
-  .help a{color:var(--navy);font-weight:700}
-  footer{margin-top:48px;background:#0f2747;color:#cfd8e8;font-size:13px;text-align:center;padding:20px 16px}
-  footer a{color:#fff;margin:0 8px;text-decoration:none}
-  @media(max-width:600px){header{flex-direction:column;text-align:center}}
-</style>
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to main content | मुख्य सामग्री पर जाएँ</a>
 <div class="tricolor"></div>
 <div class="topbar">
   <span>Government of India | भारत सरकार</span>
-  <span><a href="#main">Skip to main content | मुख्य सामग्री पर जाएँ</a><a href="#">A-</a><a href="#">A</a><a href="#">A+</a></span>
+  <span class="fs"><button type="button" data-font="dec" aria-label="Decrease text size">A-</button><button type="button" data-font="reset" aria-label="Normal text size">A</button><button type="button" data-font="inc" aria-label="Increase text size">A+</button></span>
 </div>
-
-<header>
-  <img src="logo.jpg" alt="State Emblem of India - Satyameva Jayate">
+<header class="site-header">
+  <a href="index.html"><img src="assets/img/logo.jpg" alt="State Emblem of India - Satyameva Jayate"></a>
   <div>
     <div class="hindi">नागरिक योजना पात्रता जाँच पोर्टल</div>
-    <h1>Citizen Scheme Eligibility Portal</h1>
+    <p class="en">Citizen Scheme Eligibility Portal</p>
     <p>Government of India | Digital India</p>
   </div>
 </header>
-
-<nav>
+<nav aria-label="Main navigation">
   <ul>
     <li><a href="index.html">Home | मुख्य पृष्ठ</a></li>
     <li><a href="form.html">Check Eligibility | पात्रता जाँच</a></li>
     <li><a href="track.html">Track Application | आवेदन ट्रैक करें</a></li>
-    <li><a class="active" href="faq.html">FAQs | सामान्य प्रश्न</a></li>
-    <li><a href="#">Contact Us | संपर्क करें</a></li>
+    <li><a href="faq.html" aria-current="page">FAQs | सामान्य प्रश्न</a></li>
+    <li><a href="contact.html">Contact Us | संपर्क करें</a></li>
   </ul>
 </nav>
 
 <main id="main">
   <div class="crumb"><a href="index.html">Home</a> &raquo; FAQs</div>
-  <h2 class="page">Frequently Asked Questions <small>अक्सर पूछे जाने वाले प्रश्न</small></h2>
-  <input class="search" id="search" type="search" placeholder="Search questions | प्रश्न खोजें">
+  <h1 class="page" style="margin:0;color:var(--navy);font-size:1.7rem">Frequently Asked Questions <small style="display:block;font-size:1rem;color:#555">अक्सर पूछे जाने वाले प्रश्न</small></h1>
+  <label for="search" class="hint" style="margin-top:16px">Search questions | प्रश्न खोजें</label>
+  <input class="search" id="search" type="search" placeholder="Type a keyword | कोई शब्द लिखें">
 
   <h3 class="sec">About the Portal | पोर्टल के बारे में</h3>
-
   <details>
     <summary>What is the Citizen Scheme Eligibility Portal? | यह पोर्टल क्या है?</summary>
     <div class="ans">It is an online service that checks which state and central welfare schemes you may be eligible for, based on your identity document, and prepares your applications.
@@ -85,17 +46,16 @@
   </details>
   <details>
     <summary>Is there any fee for using this service? | क्या इस सेवा का कोई शुल्क है?</summary>
-    <div class="ans">Please confirm the fee policy for your service here. Update this answer before publishing.
-      <span class="hi">कृपया अपनी सेवा की शुल्क नीति यहाँ लिखें। प्रकाशित करने से पहले इस उत्तर को अपडेट करें।</span></div>
+    <div class="ans">[Add your fee policy here.]
+      <span class="hi">[अपनी शुल्क नीति यहाँ लिखें।]</span></div>
   </details>
   <details>
-    <summary>Does being found eligible guarantee that I get the benefit? | क्या पात्र पाए जाने पर लाभ मिलना निश्चित है?</summary>
+    <summary>Does being found eligible guarantee the benefit? | क्या पात्र पाए जाने पर लाभ मिलना निश्चित है?</summary>
     <div class="ans">No. This portal checks eligibility and prepares applications. The final decision on every scheme is taken by the department that runs that scheme.
       <span class="hi">नहीं। यह पोर्टल पात्रता जाँचता है और आवेदन तैयार करता है। प्रत्येक योजना पर अंतिम निर्णय उस योजना को चलाने वाले विभाग द्वारा लिया जाता है।</span></div>
   </details>
 
   <h3 class="sec">Submitting Your Details | विवरण जमा करना</h3>
-
   <details>
     <summary>What do I need to fill in the form? | फ़ॉर्म भरने के लिए मुझे क्या चाहिए?</summary>
     <div class="ans">Your full name, email address, state or Union Territory, and one identity document in PDF, JPG or PNG format (maximum 5 MB).
@@ -103,13 +63,13 @@
   </details>
   <details>
     <summary>Which identity documents are accepted? | कौन-से पहचान दस्तावेज़ मान्य हैं?</summary>
-    <div class="ans">Upload a valid, clear and readable government-issued identity document. Add the exact list of accepted documents for your service here.
-      <span class="hi">एक वैध, स्पष्ट और पढ़ने योग्य सरकारी पहचान दस्तावेज़ अपलोड करें। मान्य दस्तावेज़ों की सटीक सूची यहाँ जोड़ें।</span></div>
+    <div class="ans">Upload a valid, clear and readable government-issued identity document. [Add the exact list of accepted documents here.]
+      <span class="hi">एक वैध, स्पष्ट और पढ़ने योग्य सरकारी पहचान दस्तावेज़ अपलोड करें। [मान्य दस्तावेज़ों की सटीक सूची यहाँ जोड़ें।]</span></div>
   </details>
   <details>
     <summary>Why should my name match the document? | मेरा नाम दस्तावेज़ से क्यों मेल खाना चाहिए?</summary>
-    <div class="ans">Your details are compared with the information extracted from your document. A mismatch can lead to wrong results or delays, so enter your name exactly as printed on it.
-      <span class="hi">आपके विवरण की तुलना दस्तावेज़ से निकाली गई जानकारी से की जाती है। अंतर होने पर गलत परिणाम या देरी हो सकती है, इसलिए नाम वैसा ही लिखें जैसा दस्तावेज़ पर छपा है।</span></div>
+    <div class="ans">Your details are compared with the information read from your document. A mismatch can lead to a request for a clearer copy or a delay, so enter your name exactly as printed on it.
+      <span class="hi">आपके विवरण की तुलना दस्तावेज़ से पढ़ी गई जानकारी से की जाती है। अंतर होने पर स्पष्ट प्रति माँगी जा सकती है या देरी हो सकती है, इसलिए नाम वैसा ही लिखें जैसा दस्तावेज़ पर छपा है।</span></div>
   </details>
   <details>
     <summary>My file will not upload. What should I do? | मेरी फ़ाइल अपलोड नहीं हो रही, क्या करूँ?</summary>
@@ -118,34 +78,32 @@
   </details>
 
   <h3 class="sec">After You Submit | जमा करने के बाद</h3>
-
   <details>
     <summary>How do I track my application? | मैं अपने आवेदन की स्थिति कैसे देखूँ?</summary>
-    <div class="ans">Open the <a href="track.html">Track Application</a> page and enter the reference number shown after submission along with your email.
+    <div class="ans">Open the <a href="track.html">Track Application</a> page and enter the reference number shown after submission, along with your email.
       <span class="hi"><a href="track.html">आवेदन ट्रैक करें</a> पृष्ठ खोलें और जमा करने के बाद दिखी संदर्भ संख्या तथा अपना ईमेल दर्ज करें।</span></div>
   </details>
   <details>
-    <summary>How long does it take to get results? | परिणाम मिलने में कितना समय लगता है?</summary>
-    <div class="ans">Results and prepared applications are sent to your email. Add the expected processing time for your service here.
-      <span class="hi">परिणाम और तैयार आवेदन आपके ईमेल पर भेजे जाते हैं। अपनी सेवा का अपेक्षित प्रसंस्करण समय यहाँ जोड़ें।</span></div>
+    <summary>What do the status messages mean? | स्थिति संदेशों का क्या अर्थ है?</summary>
+    <div class="ans"><b>Received</b>: your submission has arrived. <b>Processing</b>: your document is being read. <b>Eligibility Checked</b>: schemes have been matched. <b>Applications Prepared</b>: your applications are ready. <b>Needs Attention</b>: we need something from you, such as a clearer document; check your email.
+      <span class="hi"><b>Received</b>: आपका आवेदन प्राप्त हुआ। <b>Processing</b>: दस्तावेज़ पढ़ा जा रहा है। <b>Eligibility Checked</b>: योजनाओं का मिलान हो गया। <b>Applications Prepared</b>: आपके आवेदन तैयार हैं। <b>Needs Attention</b>: हमें आपसे कुछ चाहिए, जैसे स्पष्ट दस्तावेज़; कृपया अपना ईमेल देखें।</span></div>
   </details>
   <details>
     <summary>I did not receive an email. What should I do? | मुझे ईमेल नहीं मिला, क्या करूँ?</summary>
-    <div class="ans">Check your spam or junk folder, and make sure you entered your email correctly. You can also check your status on the <a href="track.html">Track Application</a> page.
+    <div class="ans">Check your spam or junk folder and make sure you entered your email correctly. You can also check your status on the <a href="track.html">Track Application</a> page.
       <span class="hi">अपना स्पैम/जंक फ़ोल्डर देखें और जाँचें कि ईमेल सही दर्ज किया था। आप <a href="track.html">आवेदन ट्रैक करें</a> पृष्ठ पर भी स्थिति देख सकते हैं।</span></div>
   </details>
   <details>
-    <summary>I lost my reference number. Can I still track my application? | संदर्भ संख्या खो गई, क्या मैं ट्रैक कर सकता/सकती हूँ?</summary>
-    <div class="ans">Look for the confirmation shown after you submitted, or any email you received from the portal. If you cannot find it, use the Contact Us page.
-      <span class="hi">जमा करने के बाद दिखी पुष्टि या पोर्टल से मिला कोई ईमेल देखें। न मिलने पर संपर्क करें पृष्ठ का उपयोग करें।</span></div>
+    <summary>I lost my reference number. What can I do? | संदर्भ संख्या खो गई, क्या करूँ?</summary>
+    <div class="ans">Look for the confirmation email from the portal, which contains your reference number. If you cannot find it, please <a href="contact.html">contact us</a>.
+      <span class="hi">पोर्टल से मिला पुष्टि ईमेल देखें, उसमें संदर्भ संख्या होती है। न मिलने पर कृपया <a href="contact.html">हमसे संपर्क करें</a>।</span></div>
   </details>
 
   <h3 class="sec">Privacy &amp; Security | गोपनीयता और सुरक्षा</h3>
-
   <details>
     <summary>How is my data used? | मेरे डेटा का उपयोग कैसे होता है?</summary>
-    <div class="ans">Your document and details are used only to check scheme eligibility and prepare your applications, based on the consent you give on the form, in line with the Digital Personal Data Protection Act, 2023. Add your retention and sharing policy here.
-      <span class="hi">आपके दस्तावेज़ और विवरण का उपयोग केवल योजना पात्रता जाँचने और आवेदन तैयार करने के लिए, फ़ॉर्म पर दी गई आपकी सहमति के आधार पर और डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के अनुरूप किया जाता है। अपनी डेटा संग्रहण और साझाकरण नीति यहाँ जोड़ें।</span></div>
+    <div class="ans">Your document and details are used only to check scheme eligibility and prepare your applications, based on the consent you give on the form, in line with the Digital Personal Data Protection Act, 2023. [Add your retention and sharing policy here.]
+      <span class="hi">आपके दस्तावेज़ और विवरण का उपयोग केवल योजना पात्रता जाँचने और आवेदन तैयार करने के लिए, फ़ॉर्म पर दी गई आपकी सहमति के आधार पर और डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के अनुरूप किया जाता है। [अपनी डेटा संग्रहण और साझाकरण नीति यहाँ जोड़ें।]</span></div>
   </details>
   <details>
     <summary>Will the portal ask for my OTP or password? | क्या पोर्टल मुझसे OTP या पासवर्ड माँगेगा?</summary>
@@ -153,41 +111,19 @@
       <span class="hi">नहीं। इस पोर्टल का प्रतिनिधि बताने वाले किसी भी व्यक्ति से अपना OTP, पासवर्ड या बैंक विवरण साझा न करें।</span></div>
   </details>
 
-  <div class="none" id="none">No matching questions found. | कोई मिलता-जुलता प्रश्न नहीं मिला।</div>
+  <div class="none" id="none" hidden>No matching questions found. | कोई मिलता-जुलता प्रश्न नहीं मिला।</div>
 
   <div class="help">
-    Still need help? <a href="#">Contact Us</a> | और सहायता चाहिए? <a href="#">संपर्क करें</a><br>
+    Still need help? <a href="contact.html">Contact Us</a> | और सहायता चाहिए? <a href="contact.html">संपर्क करें</a><br>
     Ready to begin? <a href="form.html">Check Your Eligibility</a> | शुरू करें: <a href="form.html">पात्रता जाँचें</a>
   </div>
 </main>
 
 <footer>
-  <p><a href="#">Terms &amp; Conditions</a>|<a href="#">Privacy Policy</a>|<a href="#">Accessibility Statement</a>|<a href="#">Help</a></p>
-  <p>Content owned, maintained and updated by the Government of India.<br>© 2026 All rights reserved.</p>
+  <p><a href="form.html">Check Eligibility</a>|<a href="track.html">Track Application</a>|<a href="faq.html">FAQs</a>|<a href="contact.html">Contact Us</a></p>
+  <p>Content owned, maintained and updated by the Government of India.<br>© <span data-year>2026</span> All rights reserved.</p>
 </footer>
-
-<script>
-  const search = document.getElementById("search");
-  const items = [...document.querySelectorAll("details")];
-  const heads = [...document.querySelectorAll("h3.sec")];
-  const none = document.getElementById("none");
-
-  search.addEventListener("input", () => {
-    const q = search.value.trim().toLowerCase();
-    let shown = 0;
-    items.forEach(d => {
-      const match = !q || d.textContent.toLowerCase().includes(q);
-      d.style.display = match ? "" : "none";
-      if (match) shown++;
-      if (q && match) d.open = true; else if (!q) d.open = false;
-    });
-    heads.forEach(h => {
-      let n = h.nextElementSibling, any = false;
-      while (n && n.tagName === "DETAILS") { if (n.style.display !== "none") any = true; n = n.nextElementSibling; }
-      h.style.display = any ? "" : "none";
-    });
-    none.style.display = shown ? "none" : "block";
-  });
-</script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/faq.js"></script>
 </body>
 </html>
