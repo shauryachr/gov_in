@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track Application | Government of India</title>
+<style>
+  :root{--navy:#1a3c6e;--saffron:#ff9933;--green:#138808;--bg:#f4f6fa;--text:#1f2937;--border:#c7cedb}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI","Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+  .tricolor{height:6px;background:linear-gradient(to right,var(--saffron) 33.3%,#fff 33.3% 66.6%,var(--green) 66.6%);border-bottom:1px solid #ddd}
+  .topbar{background:#0f2747;color:#fff;font-size:13px;padding:6px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .topbar a{color:#fff;text-decoration:none;margin-left:14px}
+  header{background:#fff;padding:14px 24px;display:flex;align-items:center;gap:18px;border-bottom:3px solid var(--navy)}
+  header img{width:80px;height:80px;object-fit:cover;border-radius:6px;flex-shrink:0}
+  header .hindi{font-size:22px;color:var(--navy);font-weight:700}
+  header h1{margin:0;font-size:24px;color:var(--navy)}
+  header p{margin:2px 0 0;font-size:14px;color:#555}
+  nav{background:var(--navy)}
+  nav ul{list-style:none;margin:0;padding:0 24px;display:flex;flex-wrap:wrap}
+  nav a{display:block;color:#fff;text-decoration:none;padding:12px 18px;font-size:15px}
+  nav a:hover,nav a.active{background:var(--saffron);color:#000}
+  main{max-width:760px;margin:32px auto;padding:0 16px}
+  .crumb{font-size:14px;margin-bottom:14px}
+  .crumb a{color:var(--navy)}
+  .card{background:#fff;border:1px solid var(--border);border-top:4px solid var(--navy);box-shadow:0 2px 6px rgba(0,0,0,.06);margin-bottom:20px}
+  .card h2{margin:0;padding:18px 24px;font-size:22px;color:var(--navy);border-bottom:1px solid var(--border)}
+  .card h2 small{display:block;font-size:15px;font-weight:600;color:#555}
+  .card .intro{padding:16px 24px 0;margin:0;font-size:15px;color:#444}
+  form{padding:8px 24px 24px}
+  label{display:block;font-weight:600;margin:18px 0 6px;font-size:15px}
+  label .hi{font-weight:400;color:#555;font-size:13.5px}
+  label .req{color:#c00}
+  input[type=text],input[type=email]{width:100%;padding:10px 12px;border:1px solid var(--border);font-size:15px;border-radius:2px}
+  input:focus{outline:3px solid #9bb8e8;border-color:var(--navy)}
+  .hint{font-size:12.5px;color:#666;margin-top:4px}
+  button{margin-top:24px;background:var(--navy);color:#fff;border:0;padding:12px 36px;font-size:16px;font-weight:600;cursor:pointer;border-radius:2px}
+  button:hover{background:#12305a}
+  button:disabled{background:#7a8aa5;cursor:wait}
+  .alert{display:none;margin:16px 24px 0;padding:12px 16px;border-left:5px solid #c00;background:#fdecea;color:#7a1010;font-size:14px}
+  #result{display:none}
+  #result .body{padding:16px 24px 24px}
+  .status{display:inline-block;padding:6px 16px;background:#eaf5e9;border:1px solid var(--green);color:#0d5c05;font-weight:700;font-size:17px;margin-bottom:14px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:9px 12px;border:1px solid var(--border);vertical-align:top}
+  th{background:#f0f4fb;color:var(--navy);width:35%}
+  pre{white-space:pre-wrap;word-break:break-word;background:#f7f8fa;border:1px solid var(--border);padding:12px;font-size:14px}
+  footer{margin-top:48px;background:#0f2747;color:#cfd8e8;font-size:13px;text-align:center;padding:20px 16px}
+  footer a{color:#fff;margin:0 8px;text-decoration:none}
+  @media(max-width:600px){header{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+
+<div class="tricolor"></div>
+<div class="topbar">
+  <span>Government of India | भारत सरकार</span>
+  <span><a href="#main">Skip to main content | मुख्य सामग्री पर जाएँ</a><a href="#">A-</a><a href="#">A</a><a href="#">A+</a></span>
+</div>
+
+<header>
+  <img src="logo.jpg" alt="State Emblem of India - Satyameva Jayate">
+  <div>
+    <div class="hindi">नागरिक योजना पात्रता जाँच पोर्टल</div>
+    <h1>Citizen Scheme Eligibility Portal</h1>
+    <p>Government of India | Digital India</p>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">Home | मुख्य पृष्ठ</a></li>
+    <li><a href="form.html">Check Eligibility | पात्रता जाँच</a></li>
+    <li><a class="active" href="track.html">Track Application | आवेदन ट्रैक करें</a></li>
+    <li><a href="#">FAQs | सामान्य प्रश्न</a></li>
+    <li><a href="#">Contact Us | संपर्क करें</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+  <div class="crumb"><a href="index.html">Home</a> &raquo; Track Application</div>
+
+  <section class="card">
+    <h2>Track Your Application <small>अपने आवेदन की स्थिति देखें</small></h2>
+    <p class="intro">Enter the reference number you received after submitting your document, along with your email.<br>
+    <span style="color:#555">दस्तावेज़ जमा करने के बाद मिली संदर्भ संख्या और अपना ईमेल दर्ज करें।</span></p>
+
+    <div id="alert" class="alert" role="alert"></div>
+
+    <form id="trackForm" novalidate>
+      <label for="ref">Reference Number <span class="hi">/ संदर्भ संख्या</span> <span class="req">*</span></label>
+      <input type="text" id="ref" required placeholder="e.g. CSE-2026-XXXXXXXX" autocomplete="off">
+
+      <label for="email">Email <span class="hi">/ ईमेल</span> <span class="req">*</span></label>
+      <input type="email" id="email" required placeholder="name@example.com">
+      <div class="hint">Use the same email you entered while applying. / आवेदन में दिया गया ईमेल ही प्रयोग करें।</div>
+
+      <button type="submit" id="btn">Track Status | स्थिति देखें</button>
+    </form>
+  </section>
+
+  <section class="card" id="result">
+    <h2>Application Status <small>आवेदन की स्थिति</small></h2>
+    <div class="body" id="resultBody"></div>
+  </section>
+</main>
+
+<footer>
+  <p><a href="#">Terms &amp; Conditions</a>|<a href="#">Privacy Policy</a>|<a href="#">Accessibility Statement</a>|<a href="#">Help</a></p>
+  <p>Content owned, maintained and updated by the Government of India.<br>© 2026 All rights reserved.</p>
+</footer>
+
+<script>
+  const WEBHOOK_URL = "https://shauryachr.app.n8n.cloud/webhook-test/portal-status";
+
+  const form = document.getElementById("trackForm");
+  const alertBox = document.getElementById("alert");
+  const btn = document.getElementById("btn");
+  const result = document.getElementById("result");
+  const body = document.getElementById("resultBody");
+
+  function showError(msg){ alertBox.textContent = msg; alertBox.style.display = "block"; }
+
+  function render(data){
+    body.innerHTML = "";
+    // n8n may return an array of items; use the first one
+    if (Array.isArray(data) && data.length === 1) data = data[0];
+
+    if (data && typeof data === "object" && !Array.isArray(data)) {
+      if (data.status) {
+        const s = document.createElement("div");
+        s.className = "status";
+        s.textContent = String(data.status);
+        body.appendChild(s);
+      }
+      const t = document.createElement("table");
+      Object.entries(data).forEach(([k, v]) => {
+        if (k === "status") return;
+        const tr = document.createElement("tr");
+        const th = document.createElement("th"); th.textContent = k;
+        const td = document.createElement("td");
+        td.textContent = (v !== null && typeof v === "object") ? JSON.stringify(v, null, 2) : String(v);
+        tr.append(th, td); t.appendChild(tr);
+      });
+      if (t.children.length) body.appendChild(t);
+    } else {
+      const p = document.createElement("pre");
+      p.textContent = typeof data === "string" ? data : JSON.stringify(data, null, 2);
+      body.appendChild(p);
+    }
+    result.style.display = "block";
+    result.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    alertBox.style.display = "none";
+    result.style.display = "none";
+
+    if (!form.checkValidity()) {
+      return showError("Please enter a reference number and a valid email. / कृपया संदर्भ संख्या और सही ईमेल दर्ज करें।");
+    }
+
+    btn.disabled = true; btn.textContent = "Checking... | जाँच हो रही है...";
+    try {
+      const res = await fetch(WEBHOOK_URL, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          reference: document.getElementById("ref").value.trim(),
+          email: document.getElementById("email").value.trim()
+        })
+      });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const text = await res.text();
+      let data; try { data = JSON.parse(text); } catch { data = text || "No details returned."; }
+      render(data);
+    } catch (err) {
+      showError("We could not fetch the status right now. Please try again later. / अभी स्थिति प्राप्त नहीं हो सकी। कृपया बाद में पुनः प्रयास करें।");
+    } finally {
+      btn.disabled = false; btn.textContent = "Track Status | स्थिति देखें";
+    }
+  });
+</script>
+</body>
+</html>
